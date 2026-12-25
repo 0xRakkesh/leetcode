@@ -8,6 +8,7 @@
 | [0011-container-with-most-water](https://github.com/0xRakkesh/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/0xRakkesh/leetcode/tree/main/0015-3sum/) | Medium |
 | [0036-valid-sudoku](https://github.com/0xRakkesh/leetcode/tree/main/0036-valid-sudoku/) | Medium |
+| [0042-trapping-rain-water](https://github.com/0xRakkesh/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/0xRakkesh/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/Rakesh-ada/leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/Rakesh-ada/leetcode/tree/main/0056-merge-intervals/) | Medium |
@@ -106,6 +107,7 @@
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/0xRakkesh/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/0xRakkesh/leetcode/tree/main/0015-3sum/) | Medium |
+| [0042-trapping-rain-water](https://github.com/0xRakkesh/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0125-valid-palindrome](https://github.com/0xRakkesh/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Rakesh-ada/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Rakesh-ada/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
@@ -125,6 +127,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/0xRakkesh/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Rakesh-ada/leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Rakesh-ada/leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Sorting
@@ -144,6 +147,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Rakesh-ada/leetcode/tree/main/0020-valid-parentheses/) | Easy |
+| [0042-trapping-rain-water](https://github.com/0xRakkesh/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0496-next-greater-element-i](https://github.com/Rakesh-ada/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Rakesh-ada/leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Bracket Sequences
@@ -153,6 +157,7 @@
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/0xRakkesh/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0496-next-greater-element-i](https://github.com/Rakesh-ada/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
