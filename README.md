@@ -96,6 +96,7 @@
 | [0242-valid-anagram](https://github.com/0xRakkesh/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/Rakesh-ada/leetcode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Rakesh-ada/leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/0xRakkesh/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -119,6 +120,7 @@
 | ------- | ------- |
 | [0202-happy-number](https://github.com/Rakesh-ada/leetcode/tree/main/0202-happy-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/0xRakkesh/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/0xRakkesh/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -183,4 +185,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/0xRakkesh/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/0xRakkesh/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
